@@ -1,0 +1,121 @@
+course_id,course_code,course_name,dept_code,cohort_id,student_count,main_teacher_id,timeslot_id,date,start_time,end_time,slot_name
+CSE201,CSE-201,Computer Science and Engineering Year 2 Course 1,CSE,CSE|2024-25|Y2,17,T006,TS02,2026-06-01,14:00,17:00,Afternoon
+CSE501,CSE-501,Computer Science and Engineering Year 5 Course 1,CSE,CSE|2021-22|Y5,16,T001,TS02,2026-06-01,14:00,17:00,Afternoon
+ENG101,ENG-101,English Year 1 Course 1,ENG,ENG|2025-26|Y1,15,T022,TS02,2026-06-01,14:00,17:00,Afternoon
+MAT501,MAT-501,Mathematics Year 5 Course 1,MAT,MAT|2021-22|Y5,17,T026,TS02,2026-06-01,14:00,17:00,Afternoon
+PHY301,PHY-301,Physics Year 3 Course 1,PHY,PHY|2023-24|Y3,15,T032,TS02,2026-06-01,14:00,17:00,Afternoon
+BBA101,BBA-101,Business Administration Year 1 Course 1,BBA,BBA|2025-26|Y1,16,T016,TS01,2026-06-01,9:00,12:00,Morning
+BBA402,BBA-402,Business Administration Year 4 Course 2,BBA,BBA|2022-23|Y4,16,T013,TS01,2026-06-01,9:00,12:00,Morning
+EEE301,EEE-301,Electrical and Electronic Engineering Year 3 Course 1,EEE,EEE|2023-24|Y3,15,T011,TS01,2026-06-01,9:00,12:00,Morning
+ENG404,ENG-404,English Year 4 Course 4,ENG,ENG|2022-23|Y4,16,T023,TS01,2026-06-01,9:00,12:00,Morning
+MAT201,MAT-201,Mathematics Year 2 Course 1,MAT,MAT|2024-25|Y2,17,T026,TS01,2026-06-01,9:00,12:00,Morning
+BBA202,BBA-202,Business Administration Year 2 Course 2,BBA,BBA|2024-25|Y2,16,T013,TS04,2026-06-02,14:00,17:00,Afternoon
+CSE502,CSE-502,Computer Science and Engineering Year 5 Course 2,CSE,CSE|2021-22|Y5,15,T006,TS04,2026-06-02,14:00,17:00,Afternoon
+ENG102,ENG-102,English Year 1 Course 2,ENG,ENG|2025-26|Y1,15,T023,TS04,2026-06-02,14:00,17:00,Afternoon
+MAT202,MAT-202,Mathematics Year 2 Course 2,MAT,MAT|2024-25|Y2,15,T029,TS04,2026-06-02,14:00,17:00,Afternoon
+PHY401,PHY-401,Physics Year 4 Course 1,PHY,PHY|2022-23|Y4,16,T034,TS04,2026-06-02,14:00,17:00,Afternoon
+BBA102,BBA-102,Business Administration Year 1 Course 2,BBA,BBA|2025-26|Y1,15,T013,TS03,2026-06-02,9:00,12:00,Morning
+CSE202,CSE-202,Computer Science and Engineering Year 2 Course 2,CSE,CSE|2024-25|Y2,17,T005,TS03,2026-06-02,9:00,12:00,Morning
+EEE302,EEE-302,Electrical and Electronic Engineering Year 3 Course 2,EEE,EEE|2023-24|Y3,15,T012,TS03,2026-06-02,9:00,12:00,Morning
+ENG402,ENG-402,English Year 4 Course 2,ENG,ENG|2022-23|Y4,15,T023,TS03,2026-06-02,9:00,12:00,Morning
+MAT502,MAT-502,Mathematics Year 5 Course 2,MAT,MAT|2021-22|Y5,16,T028,TS03,2026-06-02,9:00,12:00,Morning
+BBA403,BBA-403,Business Administration Year 4 Course 3,BBA,BBA|2022-23|Y4,16,T014,TS06,2026-06-03,14:00,17:00,Afternoon
+EEE303,EEE-303,Electrical and Electronic Engineering Year 3 Course 3,EEE,EEE|2023-24|Y3,15,T009,TS06,2026-06-03,14:00,17:00,Afternoon
+ENG103,ENG-103,English Year 1 Course 3,ENG,ENG|2025-26|Y1,16,T023,TS06,2026-06-03,14:00,17:00,Afternoon
+MAT203,MAT-203,Mathematics Year 2 Course 3,MAT,MAT|2024-25|Y2,15,T026,TS06,2026-06-03,14:00,17:00,Afternoon
+PHY501,PHY-501,Physics Year 5 Course 1,PHY,PHY|2021-22|Y5,16,T033,TS06,2026-06-03,14:00,17:00,Afternoon
+BBA103,BBA-103,Business Administration Year 1 Course 3,BBA,BBA|2025-26|Y1,16,T015,TS05,2026-06-03,9:00,12:00,Morning
+CSE203,CSE-203,Computer Science and Engineering Year 2 Course 3,CSE,CSE|2024-25|Y2,15,T003,TS05,2026-06-03,9:00,12:00,Morning
+CSE503,CSE-503,Computer Science and Engineering Year 5 Course 3,CSE,CSE|2021-22|Y5,16,T001,TS05,2026-06-03,9:00,12:00,Morning
+ENG401,ENG-401,English Year 4 Course 1,ENG,ENG|2022-23|Y4,15,T019,TS05,2026-06-03,9:00,12:00,Morning
+MAT503,MAT-503,Mathematics Year 5 Course 3,MAT,MAT|2021-22|Y5,16,T027,TS05,2026-06-03,9:00,12:00,Morning
+BBA104,BBA-104,Business Administration Year 1 Course 4,BBA,BBA|2025-26|Y1,16,T014,TS08,2026-06-04,14:00,17:00,Afternoon
+CSE504,CSE-504,Computer Science and Engineering Year 5 Course 4,CSE,CSE|2021-22|Y5,16,T001,TS08,2026-06-04,14:00,17:00,Afternoon
+EEE304,EEE-304,Electrical and Electronic Engineering Year 3 Course 4,EEE,EEE|2023-24|Y3,16,T012,TS08,2026-06-04,14:00,17:00,Afternoon
+MAT204,MAT-204,Mathematics Year 2 Course 4,MAT,MAT|2024-25|Y2,15,T029,TS08,2026-06-04,14:00,17:00,Afternoon
+PHY302,PHY-302,Physics Year 3 Course 2,PHY,PHY|2023-24|Y3,15,T033,TS08,2026-06-04,14:00,17:00,Afternoon
+BBA201,BBA-201,Business Administration Year 2 Course 1,BBA,BBA|2024-25|Y2,16,T014,TS07,2026-06-04,9:00,12:00,Morning
+CSE204,CSE-204,Computer Science and Engineering Year 2 Course 4,CSE,CSE|2024-25|Y2,15,T001,TS07,2026-06-04,9:00,12:00,Morning
+ENG104,ENG-104,English Year 1 Course 4,ENG,ENG|2025-26|Y1,18,T023,TS07,2026-06-04,9:00,12:00,Morning
+ENG403,ENG-403,English Year 4 Course 3,ENG,ENG|2022-23|Y4,15,T021,TS07,2026-06-04,9:00,12:00,Morning
+MAT504,MAT-504,Mathematics Year 5 Course 4,MAT,MAT|2021-22|Y5,15,T030,TS07,2026-06-04,9:00,12:00,Morning
+BBA401,BBA-401,Business Administration Year 4 Course 1,BBA,BBA|2022-23|Y4,17,T016,TS10,2026-06-05,14:00,17:00,Afternoon
+BBA501,BBA-501,Business Administration Year 5 Course 1,BBA,BBA|2021-22|Y5,15,T014,TS10,2026-06-05,14:00,17:00,Afternoon
+EEE401,EEE-401,Electrical and Electronic Engineering Year 4 Course 1,EEE,EEE|2022-23|Y4,15,T007,TS10,2026-06-05,14:00,17:00,Afternoon
+ENG501,ENG-501,English Year 5 Course 1,ENG,ENG|2021-22|Y5,16,T022,TS10,2026-06-05,14:00,17:00,Afternoon
+PHY101,PHY-101,Physics Year 1 Course 1,PHY,PHY|2025-26|Y1,16,T036,TS10,2026-06-05,14:00,17:00,Afternoon
+CSE301,CSE-301,Computer Science and Engineering Year 3 Course 1,CSE,CSE|2023-24|Y3,15,T003,TS09,2026-06-05,9:00,12:00,Morning
+EEE101,EEE-101,Electrical and Electronic Engineering Year 1 Course 1,EEE,EEE|2025-26|Y1,16,T010,TS09,2026-06-05,9:00,12:00,Morning
+ENG201,ENG-201,English Year 2 Course 1,ENG,ENG|2024-25|Y2,17,T022,TS09,2026-06-05,9:00,12:00,Morning
+MAT301,MAT-301,Mathematics Year 3 Course 1,MAT,MAT|2023-24|Y3,16,T026,TS09,2026-06-05,9:00,12:00,Morning
+PHY402,PHY-402,Physics Year 4 Course 2,PHY,PHY|2022-23|Y4,16,T034,TS09,2026-06-05,9:00,12:00,Morning
+BBA502,BBA-502,Business Administration Year 5 Course 2,BBA,BBA|2021-22|Y5,16,T016,TS12,2026-06-08,14:00,17:00,Afternoon
+EEE102,EEE-102,Electrical and Electronic Engineering Year 1 Course 2,EEE,EEE|2025-26|Y1,15,T011,TS12,2026-06-08,14:00,17:00,Afternoon
+ENG202,ENG-202,English Year 2 Course 2,ENG,ENG|2024-25|Y2,15,T019,TS12,2026-06-08,14:00,17:00,Afternoon
+ENG502,ENG-502,English Year 5 Course 2,ENG,ENG|2021-22|Y5,16,T024,TS12,2026-06-08,14:00,17:00,Afternoon
+PHY102,PHY-102,Physics Year 1 Course 2,PHY,PHY|2025-26|Y1,15,T034,TS12,2026-06-08,14:00,17:00,Afternoon
+BBA203,BBA-203,Business Administration Year 2 Course 3,BBA,BBA|2024-25|Y2,16,T015,TS11,2026-06-08,9:00,12:00,Morning
+CSE302,CSE-302,Computer Science and Engineering Year 3 Course 2,CSE,CSE|2023-24|Y3,16,T006,TS11,2026-06-08,9:00,12:00,Morning
+EEE402,EEE-402,Electrical and Electronic Engineering Year 4 Course 2,EEE,EEE|2022-23|Y4,15,T008,TS11,2026-06-08,9:00,12:00,Morning
+MAT302,MAT-302,Mathematics Year 3 Course 2,MAT,MAT|2023-24|Y3,15,T028,TS11,2026-06-08,9:00,12:00,Morning
+PHY502,PHY-502,Physics Year 5 Course 2,PHY,PHY|2021-22|Y5,16,T034,TS11,2026-06-08,9:00,12:00,Morning
+BBA504,BBA-504,Business Administration Year 5 Course 4,BBA,BBA|2021-22|Y5,15,T014,TS14,2026-06-09,14:00,17:00,Afternoon
+CSE303,CSE-303,Computer Science and Engineering Year 3 Course 3,CSE,CSE|2023-24|Y3,15,T004,TS14,2026-06-09,14:00,17:00,Afternoon
+EEE403,EEE-403,Electrical and Electronic Engineering Year 4 Course 3,EEE,EEE|2022-23|Y4,16,T011,TS14,2026-06-09,14:00,17:00,Afternoon
+ENG203,ENG-203,English Year 2 Course 3,ENG,ENG|2024-25|Y2,15,T022,TS14,2026-06-09,14:00,17:00,Afternoon
+PHY103,PHY-103,Physics Year 1 Course 3,PHY,PHY|2025-26|Y1,15,T035,TS14,2026-06-09,14:00,17:00,Afternoon
+EEE103,EEE-103,Electrical and Electronic Engineering Year 1 Course 3,EEE,EEE|2025-26|Y1,15,T010,TS13,2026-06-09,9:00,12:00,Morning
+EEE503,EEE-503,Electrical and Electronic Engineering Year 5 Course 3,EEE,EEE|2021-22|Y5,15,T011,TS13,2026-06-09,9:00,12:00,Morning
+ENG503,ENG-503,English Year 5 Course 3,ENG,ENG|2021-22|Y5,15,T022,TS13,2026-06-09,9:00,12:00,Morning
+MAT303,MAT-303,Mathematics Year 3 Course 3,MAT,MAT|2023-24|Y3,16,T030,TS13,2026-06-09,9:00,12:00,Morning
+PHY303,PHY-303,Physics Year 3 Course 3,PHY,PHY|2023-24|Y3,17,T036,TS13,2026-06-09,9:00,12:00,Morning
+BBA204,BBA-204,Business Administration Year 2 Course 4,BBA,BBA|2024-25|Y2,15,T016,TS16,2026-06-10,14:00,17:00,Afternoon
+CSE304,CSE-304,Computer Science and Engineering Year 3 Course 4,CSE,CSE|2023-24|Y3,16,T003,TS16,2026-06-10,14:00,17:00,Afternoon
+EEE104,EEE-104,Electrical and Electronic Engineering Year 1 Course 4,EEE,EEE|2025-26|Y1,15,T009,TS16,2026-06-10,14:00,17:00,Afternoon
+ENG504,ENG-504,English Year 5 Course 4,ENG,ENG|2021-22|Y5,16,T022,TS16,2026-06-10,14:00,17:00,Afternoon
+PHY403,PHY-403,Physics Year 4 Course 3,PHY,PHY|2022-23|Y4,15,T031,TS16,2026-06-10,14:00,17:00,Afternoon
+EEE404,EEE-404,Electrical and Electronic Engineering Year 4 Course 4,EEE,EEE|2022-23|Y4,16,T008,TS15,2026-06-10,9:00,12:00,Morning
+ENG204,ENG-204,English Year 2 Course 4,ENG,ENG|2024-25|Y2,17,T022,TS15,2026-06-10,9:00,12:00,Morning
+MAT304,MAT-304,Mathematics Year 3 Course 4,MAT,MAT|2023-24|Y3,15,T028,TS15,2026-06-10,9:00,12:00,Morning
+PHY104,PHY-104,Physics Year 1 Course 4,PHY,PHY|2025-26|Y1,16,T034,TS15,2026-06-10,9:00,12:00,Morning
+PHY503,PHY-503,Physics Year 5 Course 3,PHY,PHY|2021-22|Y5,16,T032,TS15,2026-06-10,9:00,12:00,Morning
+BBA503,BBA-503,Business Administration Year 5 Course 3,BBA,BBA|2021-22|Y5,16,T015,TS18,2026-06-11,14:00,17:00,Afternoon
+CSE101,CSE-101,Computer Science and Engineering Year 1 Course 1,CSE,CSE|2025-26|Y1,15,T001,TS18,2026-06-11,14:00,17:00,Afternoon
+EEE201,EEE-201,Electrical and Electronic Engineering Year 2 Course 1,EEE,EEE|2024-25|Y2,15,T008,TS18,2026-06-11,14:00,17:00,Afternoon
+MAT401,MAT-401,Mathematics Year 4 Course 1,MAT,MAT|2022-23|Y4,15,T025,TS18,2026-06-11,14:00,17:00,Afternoon
+PHY201,PHY-201,Physics Year 2 Course 1,PHY,PHY|2024-25|Y2,17,T032,TS18,2026-06-11,14:00,17:00,Afternoon
+BBA301,BBA-301,Business Administration Year 3 Course 1,BBA,BBA|2023-24|Y3,15,T015,TS17,2026-06-11,9:00,12:00,Morning
+CSE401,CSE-401,Computer Science and Engineering Year 4 Course 1,CSE,CSE|2022-23|Y4,15,T006,TS17,2026-06-11,9:00,12:00,Morning
+EEE501,EEE-501,Electrical and Electronic Engineering Year 5 Course 1,EEE,EEE|2021-22|Y5,18,T007,TS17,2026-06-11,9:00,12:00,Morning
+ENG301,ENG-301,English Year 3 Course 1,ENG,ENG|2023-24|Y3,16,T019,TS17,2026-06-11,9:00,12:00,Morning
+MAT101,MAT-101,Mathematics Year 1 Course 1,MAT,MAT|2025-26|Y1,15,T030,TS17,2026-06-11,9:00,12:00,Morning
+CSE102,CSE-102,Computer Science and Engineering Year 1 Course 2,CSE,CSE|2025-26|Y1,15,T006,TS20,2026-06-12,14:00,17:00,Afternoon
+EEE202,EEE-202,Electrical and Electronic Engineering Year 2 Course 2,EEE,EEE|2024-25|Y2,15,T012,TS20,2026-06-12,14:00,17:00,Afternoon
+ENG302,ENG-302,English Year 3 Course 2,ENG,ENG|2023-24|Y3,15,T022,TS20,2026-06-12,14:00,17:00,Afternoon
+MAT402,MAT-402,Mathematics Year 4 Course 2,MAT,MAT|2022-23|Y4,15,T029,TS20,2026-06-12,14:00,17:00,Afternoon
+PHY304,PHY-304,Physics Year 3 Course 4,PHY,PHY|2023-24|Y3,17,T036,TS20,2026-06-12,14:00,17:00,Afternoon
+BBA302,BBA-302,Business Administration Year 3 Course 2,BBA,BBA|2023-24|Y3,17,T018,TS19,2026-06-12,9:00,12:00,Morning
+CSE402,CSE-402,Computer Science and Engineering Year 4 Course 2,CSE,CSE|2022-23|Y4,15,T001,TS19,2026-06-12,9:00,12:00,Morning
+EEE502,EEE-502,Electrical and Electronic Engineering Year 5 Course 2,EEE,EEE|2021-22|Y5,15,T012,TS19,2026-06-12,9:00,12:00,Morning
+MAT102,MAT-102,Mathematics Year 1 Course 2,MAT,MAT|2025-26|Y1,15,T026,TS19,2026-06-12,9:00,12:00,Morning
+PHY202,PHY-202,Physics Year 2 Course 2,PHY,PHY|2024-25|Y2,16,T032,TS19,2026-06-12,9:00,12:00,Morning
+BBA303,BBA-303,Business Administration Year 3 Course 3,BBA,BBA|2023-24|Y3,15,T016,TS22,2026-06-15,14:00,17:00,Afternoon
+CSE403,CSE-403,Computer Science and Engineering Year 4 Course 3,CSE,CSE|2022-23|Y4,15,T004,TS22,2026-06-15,14:00,17:00,Afternoon
+EEE203,EEE-203,Electrical and Electronic Engineering Year 2 Course 3,EEE,EEE|2024-25|Y2,17,T011,TS22,2026-06-15,14:00,17:00,Afternoon
+MAT103,MAT-103,Mathematics Year 1 Course 3,MAT,MAT|2025-26|Y1,15,T027,TS22,2026-06-15,14:00,17:00,Afternoon
+PHY203,PHY-203,Physics Year 2 Course 3,PHY,PHY|2024-25|Y2,15,T035,TS22,2026-06-15,14:00,17:00,Afternoon
+BBA404,BBA-404,Business Administration Year 4 Course 4,BBA,BBA|2022-23|Y4,15,T018,TS21,2026-06-15,9:00,12:00,Morning
+CSE103,CSE-103,Computer Science and Engineering Year 1 Course 3,CSE,CSE|2025-26|Y1,19,T002,TS21,2026-06-15,9:00,12:00,Morning
+ENG303,ENG-303,English Year 3 Course 3,ENG,ENG|2023-24|Y3,15,T022,TS21,2026-06-15,9:00,12:00,Morning
+MAT403,MAT-403,Mathematics Year 4 Course 3,MAT,MAT|2022-23|Y4,15,T028,TS21,2026-06-15,9:00,12:00,Morning
+PHY404,PHY-404,Physics Year 4 Course 4,PHY,PHY|2022-23|Y4,17,T036,TS21,2026-06-15,9:00,12:00,Morning
+BBA304,BBA-304,Business Administration Year 3 Course 4,BBA,BBA|2023-24|Y3,16,T013,TS24,2026-06-16,14:00,17:00,Afternoon
+CSE104,CSE-104,Computer Science and Engineering Year 1 Course 4,CSE,CSE|2025-26|Y1,15,T002,TS24,2026-06-16,14:00,17:00,Afternoon
+ENG304,ENG-304,English Year 3 Course 4,ENG,ENG|2023-24|Y3,15,T020,TS24,2026-06-16,14:00,17:00,Afternoon
+MAT104,MAT-104,Mathematics Year 1 Course 4,MAT,MAT|2025-26|Y1,17,T028,TS24,2026-06-16,14:00,17:00,Afternoon
+PHY204,PHY-204,Physics Year 2 Course 4,PHY,PHY|2024-25|Y2,16,T032,TS24,2026-06-16,14:00,17:00,Afternoon
+CSE404,CSE-404,Computer Science and Engineering Year 4 Course 4,CSE,CSE|2022-23|Y4,16,T002,TS23,2026-06-16,9:00,12:00,Morning
+EEE204,EEE-204,Electrical and Electronic Engineering Year 2 Course 4,EEE,EEE|2024-25|Y2,17,T012,TS23,2026-06-16,9:00,12:00,Morning
+EEE504,EEE-504,Electrical and Electronic Engineering Year 5 Course 4,EEE,EEE|2021-22|Y5,15,T011,TS23,2026-06-16,9:00,12:00,Morning
+MAT404,MAT-404,Mathematics Year 4 Course 4,MAT,MAT|2022-23|Y4,17,T025,TS23,2026-06-16,9:00,12:00,Morning
+PHY504,PHY-504,Physics Year 5 Course 4,PHY,PHY|2021-22|Y5,16,T031,TS23,2026-06-16,9:00,12:00,Morning

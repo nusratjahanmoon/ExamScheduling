@@ -1,0 +1,32 @@
+{
+  "solver": "Backtracking + MRV + Forward Checking CSP",
+  "all_constraints_passed": true,
+  "metrics": {
+    "teacher_load_min": 6,
+    "teacher_load_max": 7,
+    "teacher_load_gap": 1,
+    "same_day_extra_exams": 0,
+    "back_to_back_conflicts": 0,
+    "average_room_utilization_percent": 21.73,
+    "room_objective_gap": 0,
+    "used_timeslots": 24,
+    "minimum_timeslots": 24,
+    "used_days": 12,
+    "minimum_days": 12,
+    "courses": 120,
+    "rooms": 5,
+    "timeslots_available": 24,
+    "invigilation_duties": 222,
+    "hard_violations": 0,
+    "soft_violations_or_gaps": 0
+  },
+  "solver_statistics": {
+    "exam_nodes": 121,
+    "exam_backtracks": 0,
+    "room_nodes": 7824,
+    "invigilator_nodes": 223,
+    "invigilator_backtracks": 0,
+    "balanced_load_lower": 6,
+    "balanced_load_upper": 7
+  }
+}

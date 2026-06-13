@@ -1,0 +1,17 @@
+rule_id,rule_type,rule_name,description
+HC01,Hard,Cohort/Student Timeslot Conflict,Courses belonging to the same cohort cannot be in the same timeslot.
+HC02,Hard,Room Capacity,Assigned room capacity must be at least the course student count.
+HC03,Hard,Room Clash,A room can host at most one exam in a timeslot.
+HC04,Hard,Own-course Invigilation,No main or co-teacher may invigilate their own course.
+HC05,Hard,Teacher Timeslot Clash,"A teacher cannot teach two exams, invigilate twice, or teach and invigilate in one timeslot."
+HC06,Hard,Teacher Availability,Only teachers marked available for the assigned timeslot may invigilate.
+HC07,Hard,Valid Timeslot and Duration,Every exam uses a listed timeslot and fits within its duration.
+HC08,Hard,Exactly-once Scheduling,Every course is scheduled exactly once.
+HC09,Hard,Required Invigilator Count,Each course receives its exact required number of distinct invigilators.
+HC10,Hard,Maximum Teacher Duty,No teacher exceeds max_duties.
+HC11,Hard,Room Type Compatibility,Lab exams must use a lab-type room; theory exams may use any capacity-compatible room.
+SC01,Soft,Teacher Load Balance,Invigilation load difference must be at most one duty.
+SC02,Soft,Back-to-back Exam Minimization,No cohort receives morning and afternoon exams on the same date.
+SC03,Soft,Same-day Exam Minimization,At most one exam per cohort per date.
+SC04,Soft,Room Utilization Optimization,Room assignment must achieve the exact maximum utilization score for each fixed timeslot.
+SC05,Soft,Schedule Compactness,Use the theoretical minimum number of timeslots and exam dates allowed by room capacity.
