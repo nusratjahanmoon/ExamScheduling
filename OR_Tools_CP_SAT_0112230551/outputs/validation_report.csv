@@ -1,0 +1,17 @@
+rule_id,rule_type,rule_name,violations,target,status,details
+HC01,Hard,Cohort/Student Timeslot Conflict,0,0,PASS,Cohort-level proxy because the uploaded CSV has no student enrollment table.
+HC02,Hard,Room Capacity,0,0,PASS,Every assigned room must hold all registered students.
+HC03,Hard,Room Clash,0,0,PASS,No room may host two exams in one timeslot.
+HC04,Hard,Own-course Invigilation,0,0,PASS,Main and co-teachers are both checked.
+HC05,Hard,Teacher Timeslot Clash,0,0,PASS,"teaching=0, duplicate_invigilation=0, teach_and_invigilate=0"
+HC06,Hard,Teacher Availability,0,0,PASS,Availability matrix is checked for every roster row.
+HC07,Hard,Valid Timeslot and Duration,0,0,PASS,"invalid_slots=0, duration_errors=0"
+HC08,Hard,Exactly-once Scheduling,0,0,PASS,"missing=0, duplicate_rows=0, unknown=0"
+HC09,Hard,Required Invigilator Count,0,0,PASS,"wrong_course_counts=0, repeated_teacher_same_course=0"
+HC10,Hard,Maximum Teacher Duty,0,0,PASS,All teacher duty totals are compared with max_duties.
+HC11,Hard,Room Type Compatibility,0,0,PASS,Theory exams are unrestricted; lab exams require lab-type rooms.
+SC01,Soft,Teacher Load Balance,0,load gap <= 1,PASS,"minimum=6, maximum=7, gap=1"
+SC02,Soft,Back-to-back Exam Minimization,0,0,PASS,Morning+afternoon on the same date is impossible when same-day extras are zero.
+SC03,Soft,Same-day Exam Minimization,0,0,PASS,At most one exam is allowed per cohort per date.
+SC04,Soft,Room Utilization Optimization,0,optimality gap = 0,PASS,"actual_score=26067947, exact_optimum=26067947"
+SC05,Soft,Schedule Compactness,0,minimum slots and days,PASS,"used_slots=24, lower_bound_slots=24, used_days=12, lower_bound_days=12"
